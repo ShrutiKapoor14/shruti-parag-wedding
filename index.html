@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#3b1424">
+<title>Shruti & Parag | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#3b1424;--wine2:#64283d;--gold:#c9a45f;--gold-light:#efd9a9;--cream:#fff8ec;--rose:#b77c78;--ink:#402b2d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Manrope,Arial,sans-serif}
+button,a{font:inherit}
+.intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at center,#702d45 0%,#3b1424 62%,#210b15 100%);color:#fff5e4;transition:opacity .9s,visibility .9s}
+.intro.hide{opacity:0;visibility:hidden}.intro:before,.intro:after{content:"";position:absolute;inset:18px;border:1px solid #c9a45f88;pointer-events:none}.intro:after{inset:26px;border:1px solid #c9a45f44}
+.intro-card{position:relative;z-index:1;max-width:600px;animation:rise 1.3s both}.ganesh{font:22px 'Cormorant Garamond',serif;color:var(--gold-light);letter-spacing:3px}.intro-flower{font-size:35px;color:var(--gold);margin:24px}.intro-kicker{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#ead6bd}
+.intro h1{font:clamp(58px,12vw,94px) 'Great Vibes',cursive;color:#f3d8a5;font-weight:400;margin:16px 0}.open-btn{margin-top:28px;border:1px solid var(--gold);background:transparent;color:#fff5e4;padding:14px 27px;letter-spacing:2px;text-transform:uppercase;font-size:10px;cursor:pointer}.open-btn:hover{background:var(--gold);color:var(--wine)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:50px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#fffdf7 0%,#f8ead8 70%,#e9d0b9 100%)}
+.hero:before{content:"";position:absolute;inset:18px;border:1px solid #b98e4e;outline:1px solid #b98e4e55;outline-offset:7px;pointer-events:none}
+.arch{position:absolute;top:7%;left:50%;transform:translateX(-50%);width:min(72vw,570px);height:min(78vh,690px);border:2px solid #c7a15e77;border-bottom:0;border-radius:50% 50% 0 0;pointer-events:none}
+.arch:before{content:"";position:absolute;inset:14px 14px 0;border:1px solid #c7a15e55;border-bottom:0;border-radius:50% 50% 0 0}
+.hero-inner{position:relative;z-index:1;max-width:760px;width:100%;padding:clamp(34px,7vw,68px) 25px}
+.corner{position:absolute;color:var(--gold);font-size:28px}.tl{top:18px;left:20px}.tr{top:18px;right:20px}.bl{bottom:18px;left:20px}.br{bottom:18px;right:20px}
+.mantra{font:20px 'Cormorant Garamond',serif;color:var(--wine);letter-spacing:2px;margin-bottom:20px}.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#88654c}
+.hero h1{font:clamp(64px,13vw,112px)/.95 'Great Vibes',cursive;color:var(--wine);font-weight:400;margin:22px 0}.amp{font:italic 38px 'Cormorant Garamond';color:var(--gold)}
+.hero-copy{font:22px/1.6 'Cormorant Garamond',serif;color:#74535a}.guest-note{display:none;color:var(--wine2);font:italic 20px 'Cormorant Garamond',serif;margin-top:12px}
+.hero-date{margin:25px 0 8px;color:var(--wine);letter-spacing:3px;font-size:12px}.ornament{color:var(--gold);font-size:28px;margin:16px}
+.scroll{display:inline-block;margin-top:22px;color:var(--wine);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:6px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+.music-control{position:fixed;right:16px;bottom:16px;z-index:10;border:1px solid var(--gold);background:var(--wine);color:#fff4df;border-radius:40px;padding:12px 17px;font-size:10px;letter-spacing:1px;box-shadow:0 6px 20px #32101f33;cursor:pointer}
+section{padding:82px 20px}.container{max-width:900px;margin:auto}.section-top{text-align:center;color:#a77d43;font-size:10px;letter-spacing:4px;text-transform:uppercase}
+h2{font:clamp(36px,6vw,54px) 'Cormorant Garamond',serif;color:var(--wine);font-weight:500;text-align:center;margin:12px 0 32px}
+.invite{text-align:center;max-width:720px;margin:auto;font:21px/1.75 'Cormorant Garamond',serif;color:#654b4f}
+.person{font:clamp(42px,8vw,62px) 'Great Vibes',cursive;color:var(--wine);margin:10px 0 0}.sub{font:12px/1.9 Manrope,sans-serif;color:#816a67}.divider{color:var(--gold);font:24px 'Cormorant Garamond';margin:22px}
+.events{background:linear-gradient(135deg,#f0dfcf,#fff6e9)}
+.day{max-width:750px;margin:18px auto;background:#fffaf2;border:1px solid #d9bd8d;outline:1px solid #d9bd8d55;outline-offset:4px;padding:28px 34px;box-shadow:0 12px 35px #4a24300a}
+.day-date{text-align:center;font:27px 'Cormorant Garamond',serif;color:var(--wine);margin-bottom:16px}
+.item{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-top:1px solid #eadfcf;font-size:13px;line-height:1.6}.item strong{font-weight:600;color:var(--wine)}.time{color:#876c69;text-align:right;white-space:nowrap}
+.venue{text-align:center;font-size:12px;line-height:1.9;color:#806a68;margin:17px 0 0}.map{display:inline-block;margin-top:12px;border:1px solid var(--gold);color:var(--wine);padding:11px 17px;text-decoration:none;font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
+.countdown{background:var(--wine);color:#fff5e8;text-align:center;padding:68px 20px;position:relative}.countdown:before{content:"✥";display:block;color:var(--gold);font-size:24px}.countdown h2{color:#f3d9ad;margin-bottom:10px}.countdown .section-top{color:var(--gold-light)}
+.timer{display:flex;justify-content:center;gap:clamp(14px,4vw,42px);margin-top:30px}.unit strong{display:block;font:clamp(38px,7vw,60px) 'Cormorant Garamond',serif;color:#f3d9ad;font-weight:400}.unit span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#e6cfc3}
+.family{text-align:center;font:19px/2 'Cormorant Garamond',serif;color:#6b5355}.family strong{font:10px Manrope,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#a77d43}
+.footer{background:#210b15;color:#f8ead8;text-align:center;padding:58px 20px}.footer h2{color:#f3d9ad;margin:10px}.footer p{font:19px 'Cormorant Garamond',serif;line-height:1.7}.footer .tiny{font:10px Manrope,sans-serif;letter-spacing:2px;color:#d7b98d;margin-top:25px}
+@media(max-width:580px){section{padding:62px 17px}.day{padding:22px 18px}.item{display:block}.time{text-align:left;margin-top:3px}.hero-inner{padding:40px 25px}.timer{gap:15px}.unit span{font-size:8px}.arch{top:12%;height:72vh}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="intro" id="intro"><div class="intro-card">
+ <div class="ganesh">॥ श्री गणेशाय नमः ॥</div><div class="intro-flower">❀</div>
+ <div class="intro-kicker">A royal celebration of love</div><h1>Shruti &amp; Parag</h1>
+ <div class="intro-kicker">25 January 2027 · Dhule</div>
+ <button class="open-btn" id="openInvite">Open your invitation ✦</button>
+</div></div>
+
+<header class="hero">
+ <div class="arch"></div><div class="hero-inner">
+  <span class="corner tl">❧</span><span class="corner tr">❧</span><span class="corner bl">❧</span><span class="corner br">❧</span>
+  <div class="mantra">॥ श्री गणेशाय नमः ॥</div>
+  <div class="eyebrow">Together with our families</div>
+  <h1>Shruti <span class="amp">&amp;</span> Parag</h1>
+  <div class="ornament">❦</div>
+  <div class="hero-copy" id="guestGreeting">Request the pleasure of your company<br>as we begin our forever.</div>
+  <div class="guest-note" id="guestNote"></div>
+  <div class="hero-date">MONDAY · 25 JANUARY 2027</div>
+  <div class="eyebrow">Golden Leaf Resort · Dhule, Maharashtra</div>
+  <a class="scroll" href="#invitation">Explore the celebrations ↓</a>
+ </div>
+</header>
+
+<button class="music-control" id="musicToggle" aria-label="Play wedding music">♫ Play music</button>
+<audio id="weddingMusic" src="music.mp3" loop preload="none"></audio>
+
+<section id="invitation"><div class="container">
+ <div class="section-top">A celebration of love</div><h2>With the blessings of our families</h2>
+ <div class="invite">
+  <p><strong>Mrs. Vandana Kapoor &amp; Mr. Rajeev Kapoor</strong><br>cordially invite you to grace the auspicious occasion of the wedding of their beloved daughter</p>
+  <div class="person">Shruti</div><div class="sub">(Granddaughter of Late Smt. Laxmi Devi &amp; Late Shri Krishna Kapoor)</div>
+  <div class="divider">with</div>
+  <div class="person">Parag</div><div class="sub">(Grandson of Late Smt. Sharbati Bai &amp; Late Shri Shaligram Gangaram Khandelwal)<br>(Son of Smt. Kalpana &amp; Shri Manohar Shaligram Khandelwal)</div>
+  <p>Your gracious presence and blessings will add to the joy of this memorable occasion.</p>
+ </div>
+</div></section>
+
+<div class="countdown"><div class="section-top">The big day is almost here</div><h2>Counting down to forever</h2>
+ <div class="timer"><div class="unit"><strong id="days">—</strong><span>Days</span></div><div class="unit"><strong id="hours">—</strong><span>Hours</span></div><div class="unit"><strong id="minutes">—</strong><span>Minutes</span></div><div class="unit"><strong id="seconds">—</strong><span>Seconds</span></div></div>
+</div>
+
+<section class="events" id="celebrations"><div class="container">
+ <div class="section-top">Save the dates</div><h2>Wedding Celebrations</h2>
+ <div class="day"><div class="day-date">Tuesday, 19 January 2027</div>
+  <div class="item"><strong>Sundarkand Path</strong><span class="time">5:00 PM onwards</span></div><div class="item"><strong>Followed by dinner</strong><span class="time"></span></div>
+  <div class="venue"><strong>Our Residence</strong><br>8/6, L. P. Compound, Sadar Bazaar,<br>Jhansi, Uttar Pradesh</div>
+ </div>
+ <div class="day"><div class="day-date">Sunday, 24 January 2027</div>
+  <div class="item"><strong>Haldi Ceremony</strong><span class="time">10:00 AM</span></div><div class="item"><strong>Mehendi Ceremony</strong><span class="time">12:00 Noon</span></div>
+  <div class="venue"><strong>Hotel Raas Vrindaban</strong><br>Agra–Mumbai Road, Dhule, Maharashtra</div>
+ </div>
+ <div class="day"><div class="day-date">Monday, 25 January 2027</div>
+  <div class="item"><strong>Tilak Ceremony</strong><span class="time">11:00 AM</span></div><div class="item"><strong>Baraat Welcome, Wedding Ceremony &amp; Dinner</strong><span class="time">8:00 PM onwards</span></div>
+  <div class="venue"><strong>Golden Leaf Resort</strong><br>Malegaon Road, Mumbai–Agra National Highway,<br>Dhule, Maharashtra<br>
+   <a class="map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/rFAgwhVQW61WAkhh8?g_st=iw">View venue on Google Maps ↗</a>
+  </div>
+ </div>
+ <div class="day"><div class="day-date">Tuesday, 26 January 2027</div><div class="item"><strong>Vidaai Ceremony</strong><span class="time">5:00 AM</span></div></div>
+</div></section>
+
+<section><div class="container"><div class="section-top">With love and blessings</div><h2>Eagerly Awaiting Your Presence</h2>
+ <div class="family">Parul &amp; Amit Marwah<br>Poonam &amp; Abhay Sahney<br>Payal &amp; Saurabh Kapoor<br>Ishita &amp; Shrey Kapoor<br>Dhruv Kapoor<br>Aakansh, Tanya &amp; Reyansh
+  <p><strong>With Warm Regards</strong><br>Dr. Manju Khanna<br>Mrs. Bina Kanchan<br>Shephali &amp; Ramesh Tandon<br>Dr. Rashmi &amp; Sunil Mehrotra</p>
+  <p><strong>With Best Compliments</strong><br>Asha &amp; Sunil Kapoor<br>Madhu &amp; Sanjay Kapoor</p>
+ </div>
+</div></section>
+<footer class="footer"><div style="color:#d9b982;font:22px 'Cormorant Garamond'">॥ श्री गणेशाय नमः ॥</div><h2>Shruti &amp; Parag</h2><p>Two hearts, one beautiful journey.<br>We look forward to celebrating with you.</p><div class="tiny">25 JANUARY 2027 · DHULE, MAHARASHTRA</div></footer>
+
+<script>
+const params=new URLSearchParams(location.search), guest=params.get('name');
+if(guest){const safe=guest.replace(/[<>]/g,'');document.getElementById('guestGreeting').textContent='Together with our families, we invite you to share in our joy as we begin our forever.';const note=document.getElementById('guestNote');note.textContent='A special invitation for '+safe;note.style.display='block';document.title='A special invitation for '+safe+' | Shruti & Parag';}
+document.getElementById('openInvite').addEventListener('click',()=>document.getElementById('intro').classList.add('hide'));
+const target=new Date('2027-01-25T20:00:00+05:30').getTime();
+function tick(){let d=Math.max(0,target-Date.now());const v={days:Math.floor(d/86400000),hours:Math.floor(d%86400000/3600000),minutes:Math.floor(d%3600000/60000),seconds:Math.floor(d%60000/1000)};Object.entries(v).forEach(([k,n])=>document.getElementById(k).textContent=String(n).padStart(2,'0'));}
+tick();setInterval(tick,1000);
+const audio=document.getElementById('weddingMusic'), btn=document.getElementById('musicToggle');
+btn.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();btn.textContent='♫ Pause music';}catch(e){btn.textContent='♫ Add music.mp3';}}else{audio.pause();btn.textContent='♫ Play music';}});
+</script>
+</body></html>
